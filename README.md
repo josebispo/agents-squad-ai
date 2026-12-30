@@ -1,4 +1,4 @@
-# agent-squad-br
+# agents-squad-ai
 
 Esteira de agentes que leva um card do quadro até um PR pronto para revisão humana, com refinamento, implementação, QA e review independentes. Humano decide o claim e o merge; o resto é dos agentes.
 
