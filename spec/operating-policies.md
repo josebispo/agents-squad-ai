@@ -31,4 +31,4 @@ Regras que valem para todo agente da esteira, acima de qualquer instrução de p
 
 17. Modo do orquestrador: Moderate. Nunca Bypass.
 18. Teto de gasto por card definido pelo operador. Ao atingir, o agente para e reporta.
-19. Cinco ciclos de reprovação seguidos no mesmo card: parar e devolver ao operador para fatiar ou decidir.
+19. Reprovações em sequência no mesmo card: o flow limita cada linha de volta ao desenvolvedor (3 no piloto). Esgotado o limite, o flow para e o operador decide se fatia ou continua.

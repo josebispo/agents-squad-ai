@@ -13,10 +13,12 @@ Flow desenhado na aba Flows do app. Cada bloco Agente usa Claude e roda em workt
 | 7 | Você | operador | Refino bloqueado: decidir a dúvida de negócio. | 1 |
 | 8 | Merge | n/a | Junta o worktree na branch do projeto. Sem push. | fim |
 
-- Linhas que voltam ao bloco 2: limite 5 (política 19).
+- Linhas que voltam ao bloco 2: limite 3 por linha no piloto (política 19). O limite vale por linha, não somado.
 - Teto de gasto por execução: definir antes de ligar.
 - Só Claude e Codex julgam; use Claude nos blocos 1, 4 e 5.
 - Cada bloco aponta para os arquivos copiados em `.specs/agent-workflow/` do projeto alvo.
 - QA e reviewer rodam depois do teste e no mesmo SHA; um commit novo do dev reinicia a partir do bloco 3.
 
-Não verificado: este desenho ainda não rodou. O formato JSON de `octo flow add --file` não foi lido; depois de criar o flow no app, `octo flow show <id> --json` o exporta para versionar aqui.
+O flow montado na aba Flows está exportado em `flows/squad.json` (pasta do projeto trocada por `<PASTA_DO_PROJETO>`). Os prompts dos blocos vêm de `flow-prompts/`. Não há bloco Merge: o merge é manual, depois do SIM no portão humano.
+
+Não verificado: este flow ainda não rodou. Não sei como a saída de um bloco chega ao seguinte, nem se o worktree do desenvolvedor enxerga o `REFINAMENTO.md` do refinador. O piloto prova isso.

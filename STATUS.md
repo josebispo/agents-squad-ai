@@ -7,7 +7,7 @@ Atualizado ao fechar cada fase.
 | 0. Leitura do ai-squad, do Octo e do inventário local | feito | leitura de `workflow.md` parcial: guia Jira, `runtime.json`, `developer.md` lidos por inteiro; demais papéis, só a estrutura |
 | 1. Esqueleto do repo, guia ClickUp, adaptadores | feito | `runtime.json` do projeto-piloto em `.local/` é JSON válido e sem `{{`; os subagentes ainda não foram carregados numa sessão nova |
 | 2. Políticas e skills | feito em texto | não testado com agente |
-| 3. Octo (Moderate, perfis, teto de gasto) | pendente | o formato do `OCTO.md` não foi confirmado na documentação do Octo |
+| 3. Flow no Octo (lucasmarujo) | montado, 6 blocos, 4 voltas de 3 | conferido no arquivo salvo do app; exportado em `flows/squad.json`; ainda não executado; teto de gasto herdado do padrão, unidade não confirmada |
 | 4. Piloto em um card pequeno | pendente | nada provado: sem QA reprovando de fato, sem mutação |
 
 ## Não verificado
