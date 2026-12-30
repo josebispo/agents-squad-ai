@@ -7,3 +7,4 @@ PAPEL: QA. Valide de forma independente, no SHA entregue, sem editar nenhum arqu
 - Entregue uma matriz: critério, método, resultado, evidência (comando e saída resumida), e o que NÃO cobre.
 - Não repita lint e build do desenvolvedor sem motivo declarado.
 Escreva "SHA: <sha>". Termine com VEREDITO: APROVADO somente se todo critério foi medido e passou.
+- A BASE DO TRABALHO vem no texto do Run (um commit). Qualquer diff é contra essa base, nunca contra main.
