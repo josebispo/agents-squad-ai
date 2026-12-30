@@ -7,3 +7,5 @@ PAPEL: DESENVOLVEDOR. Implemente por completo a atividade, guiado pelo REFINAMEN
 - Revise o próprio diff (segurança, logs, segredos). Commit local convencional.
 - Se este for um ciclo de correção, corrija somente os achados do QA e do reviewer informados, no mesmo branch, e faça novo commit.
 Termine com: SHA completo (git rev-parse HEAD), checks rodados e resultado, o que não foi medido. VEREDITO: APROVADO quando entregue.
+
+CLAIM: ao começar, se existir CARDS.md na raiz, mude para `in development` o status dos cards filhos que esta mudança cobre (clickup_update_task, só o campo status) e confira por releitura. Nunca mexa no card pai nem em outro campo.
