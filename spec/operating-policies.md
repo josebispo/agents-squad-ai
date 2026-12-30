@@ -32,4 +32,4 @@ Regras que valem para todo agente da esteira, acima de qualquer instrução de p
 17. Modo do orquestrador: Moderate. Nunca Bypass.
 18. Teto de gasto por card definido pelo operador. Ao atingir, o agente para e reporta.
 19. Reprovações em sequência no mesmo card: o flow limita cada linha de volta ao desenvolvedor (3 no piloto). Esgotado o limite, o flow para e o operador decide se fatia ou continua.
-20. Escrita no quadro: só o papel Criador de cards escreve, e apenas para criar cards filhos do card pai informado, na lista do pai. Nenhum papel edita, move, reatribui, comenta ou apaga card existente, e ninguém apaga card. A criação é conferida por releitura independente.
+20. Escrita no quadro: só o papel Criador de cards escreve, e apenas para criar cards filhos do card pai informado, na lista do pai. Nenhum papel edita, move, reatribui, comenta ou apaga card existente, e ninguém apaga card. Única exceção: o Criador corrige, em até 2 tentativas, os cards que ele mesmo criou na execução. A criação é conferida por releitura independente, comparando conteúdo e ids de critério, não a numeração do quadro.
