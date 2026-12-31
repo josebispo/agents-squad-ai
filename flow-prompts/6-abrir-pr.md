@@ -12,4 +12,6 @@ O que fazer:
 3. No ClickUp (MCP clickup), apenas nos cards listados no CARDS.md que esta mudança cobre: mude o status para `in code review` e comente o link do PR. Nunca para `in qa`, `ready for deployment`, `done` ou `Closed`. Nunca no card pai.
 4. Releia o PR (`gh pr view`) e os cards (clickup_get_task) e confira: PR em rascunho, base main, status e comentário aplicados.
 
+Se a mudança toca o front (por exemplo apps/ecosystem-web), a descrição do PR leva os prints das telas que o QA capturou, um por critério visual, e o relato do QA diz onde estão os arquivos. Sem esses prints em mudança de front, não abra o PR: VEREDITO: REPROVADO e o motivo.
+
 Termine com o link do PR e os ids dos cards movidos. VEREDITO: APROVADO só se o PR existe em rascunho e os cards foram conferidos por releitura.
